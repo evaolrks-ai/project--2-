@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Vollkorn:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <title>Frame Wave</title>
+</head>
+<body>
+
+    <header class="header">
+        <img src="img/logo.jpg" alt="logo" width="50">
+        <h3 class="header-title">Frame Wave</h3>
+        <nav>
+            <ul class="nav-list">
+                <li><a href="#">Catalog</a></li>
+                <li><a href="#">Top 10</a></li>
+                <li><a href="#">About the project</a></li>
+                <li><a href="#">Contacts</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero__badge">My personal list</div>
+        <h1 class="hero__title">Ride the <span>FrameWave</span></h1>
+        <p class="hero__subtitle">Discover movies, feel the vibe, and explore cinema like never before.</p>
+    </section>
+
+    <div class="filters">
+        <button class="filters-btn is-active">All</button>
+        <button class="filters-btn">My favorite</button>
+        <button class="filters-btn">Horror</button>
+        <button class="filters-btn">Romance</button>
+        <button class="filters-btn">Drama</button>
+        <button class="filters-btn">Mystic</button>
+    </div>
+
+    <main class="catalog">
+        <div class="catalog-grid">
+
+            <div class="card">
+                <div class="card-poster">
+                    <img src="img/bridgerton.JPG" alt="bridgerton">
+                    <div class="card-rating">⭐ 9.8</div>
+                    <div class="card-overlay">
+                        <button class="btn-open" data-modal-open1>Детальніше</button>
+                    </div>
+                </div>
+                <div class="card-body">
+                    <p class="genre">REGENCY ROMANCE</p>
+                    <h3>Bridgerton</h3>
+                    <p>2020</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-poster">
+                    <img src="img/jennifer's body.JPG" alt="Jennifer's Body">
+                    <div class="card-rating">⭐ 8.7</div>
+                    <div class="card-overlay">
+                        <button class="btn-open" data-modal-open2>Детальніше</button>
+                    </div>
+                </div>
+                <div class="card-body">
+                    <p class="genre">COMEDY HORROR</p>
+                    <h3>Jennifer's Body</h3>
+                    <p>2009</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-poster">
+                    <img src="img/desperate housewives .JPG" alt="Desperate Housewives">
+                    <div class="card-rating">⭐ 9.9</div>
+                    <div class="card-overlay">
+                        <button class="btn-open" data-modal-open3>Детальніше</button>
+                    </div>
+                </div>
+                <div class="card-body">
+                    <p class="genre">COMEDY DRAMA</p>
+                    <h3>Desperate Housewives</h3>
+                    <p>2004</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-poster">
+                    <img src="img/gossip girl.JPG" alt="Gossip Girl">
+                    <div class="card-rating">⭐ 10</div>
+                    <div class="card-overlay">
+                        <button class="btn-open" data-modal-open4>Детальніше</button>
+                    </div>
+                </div>
+                <div class="card-body">
+                    <p class="genre">TEEN DRAMA</p>
+                    <h3>Gossip Girl</h3>
+                    <p>2007</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-poster">
+                    <img src="img/the devil wears prada.JPG" alt="The Devil Wears Prada">
+                    <div class="card-rating">⭐ 10</div>
+                    <div class="card-overlay">
+                        <button class="btn-open" data-modal-open5>Детальніше</button>
+                    </div>
+                </div>
+                <div class="card-body">
+                    <p class="genre">COMEDY DRAMA</p>
+                    <h3>The Devil Wears Prada</h3>
+                    <p>2006</p>
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-poster">
+                    <img src="img/Bridesmaids.JPG" alt="Bridesmaids">
+                    <div class="card-rating">⭐ 8.5</div>
+                    <div class="card-overlay">
+                        <button class="btn-open" data-modal-open6>Детальніше</button>
+                    </div>
+                </div>
+                <div class="card-body">
+                    <p class="genre">COMEDY DRAMA</p>
+                    <h3>Bridesmaids</h3>
+                    <p>2011</p>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-col">
+                <img src="img/logo.jpg" alt="logo" width="40">
+                <h4>Frame Wave</h4>
+                <p>A personal movie catalog curated with love.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Navigation</h4>
+                <ul class="footer-nav">
+                    <li><a href="#">Catalog</a></li>
+                    <li><a href="#">Top 10</a></li>
+                    <li><a href="#">About the project</a></li>
+                    <li><a href="#">Contacts</a></li>
+                </ul>
+            </div>
+        <p class="footer-copy">© 2026 Frame Wave. By Eva.</p>
+    </footer>
+
+    <div class="backdrop is-hidden" data-modal1>
+        <div class="modal">
+            <button class="btn-close" data-modal-close1>✕</button>
+            <div class="position">
+                <h2>Bridgerton</h2>
+<p><strong>Жанр:</strong> історична драма, романтика</p>
+<p><strong>Рік:</strong> 2020</p>
+<p><strong>Рейтинг:</strong> ⭐ 9.8</p>
+
+<p>
+Події серіалу розгортаються в Лондоні епохи Регентства, де світ аристократії сповнений інтриг,
+пліток і боротьби за вигідні шлюби. У центрі сюжету — родина Бріджертонів та їхні романтичні історії.
+</p>
+
+<p>
+Це серіал про кохання, соціальний статус і вибір між почуттями та очікуваннями суспільства.
+</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="backdrop is-hidden" data-modal2>
+        <div class="modal">
+            <button class="btn-close" data-modal-close2>✕</button>
+            <div class="position">
+                <h2>Jennifer's Body</h2>
+               <p><strong>Жанр:</strong> комедія, жахи</p>
+<p><strong>Рік:</strong> 2009</p>
+<p><strong>Рейтинг:</strong> ⭐ 8.7</p>
+
+<p>
+Історія про популярну школярку Дженніфер, яка після дивного ритуалу стає одержимою
+і починає полювати на хлопців зі свого містечка.
+</p>
+
+<p>
+Її найкраща подруга намагається зрозуміти, що сталося, і зупинити її,
+поки не стало занадто пізно.
+</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="backdrop is-hidden" data-modal3>
+        <div class="modal">
+            <button class="btn-close" data-modal-close3>✕</button>
+            <div class="position">
+                <h2>Desperate Housewives</h2>
+                <p><strong>Жанр:</strong> комедія, драма</p>
+<p><strong>Рік:</strong> 2004</p>
+<p><strong>Рейтинг:</strong> ⭐ 9.9</p>
+
+<p>
+Серіал про життя кількох жінок, які мешкають на, здавалося б, ідеальній вулиці Вістерія Лейн.
+</p>
+
+<p>
+За фасадом ідеального життя приховуються таємниці, інтриги, зради та навіть злочини.
+Кожна героїня має власну історію і власні проблеми.
+</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="backdrop is-hidden" data-modal4>
+        <div class="modal">
+            <button class="btn-close" data-modal-close4>✕</button>
+            <div class="position">
+                <h2>Gossip Girl</h2>
+                <p><strong>Жанр:</strong> підліткова драма</p>
+<p><strong>Рік:</strong> 2007</p>
+<p><strong>Рейтинг:</strong> ⭐ 10</p>
+
+<p>
+Життя елітної молоді Манхеттена, де кожен крок героїв стає відомим завдяки анонімному блогу
+"Пліткарка".
+</p>
+
+<p>
+Серіал про дружбу, кохання, зради та боротьбу за статус у світі багатства і впливу.
+</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="backdrop is-hidden" data-modal5>
+        <div class="modal">
+            <button class="btn-close" data-modal-close5>✕</button>
+            <div class="position">
+                <h2>The Devil Wears Prada</h2>
+                <p><strong>Жанр:</strong> комедія, драма</p>
+<p><strong>Рік:</strong> 2006</p>
+<p><strong>Рейтинг:</strong> ⭐ 10</p>
+
+<p>
+Молода журналістка Енді отримує роботу асистентки у впливовому модному журналі.
+Її керівниця — жорстка і вимоглива редакторка.
+</p>
+
+<p>
+Фільм про кар'єру, самореалізацію та вибір між особистим життям і професійним успіхом.
+</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="backdrop is-hidden" data-modal6>
+        <div class="modal">
+            <button class="btn-close" data-modal-close6>✕</button>
+            <div class="position">
+                <h2>Bridesmaids</h2>
+               <p><strong>Жанр:</strong> комедія</p>
+<p><strong>Рік:</strong> 2011</p>
+<p><strong>Рейтинг:</strong> ⭐ 8.5</p>
+
+<p>
+Весела і трохи хаотична історія про дружку на весіллі, яка намагається організувати ідеальне свято.
+</p>
+
+<p>
+Але все йде не за планом: конкуренція, незручні ситуації та купа кумедних моментів
+перетворюють підготовку на справжній хаос.
+</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
